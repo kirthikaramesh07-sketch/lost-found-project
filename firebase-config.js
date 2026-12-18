@@ -9,7 +9,7 @@ export const firebaseConfig = {
   projectId: "lost-found-yourname",
   storageBucket: "lost-found-yourname.firebasestorage.app",
   messagingSenderId: "638270731590",
-  appId: "1:638270731590:web:a4031ae40e6719251a6147"
+  appId: "1:638270731590:web:39276f069db41a7f1a6147"
 };
 
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
